@@ -11,14 +11,14 @@ app.use(cors());
 app.use(express.json());
 
 // Serve static frontend files from 'assets' and root
-app.use('/assets', express.static(path.join(__dirname, 'assets')));
-app.use('/Images', express.static(path.join(__dirname, 'Images')));
-app.use('/images', express.static(path.join(__dirname, 'images')));
-app.use('/Temple images', express.static(path.join(__dirname, 'Temple images')));
-app.use('/Spritual', express.static(path.join(__dirname, 'Spritual')));
-app.use('/Grand festival & images', express.static(path.join(__dirname, 'Grand festival & images')));
-app.use('/Festivals', express.static(path.join(__dirname, 'Grand festival & images')));
+app.use('/assets', express.static(path.join(__dirname, 'assets'), { maxAge: 0 }));
+app.use('/images', express.static(path.join(__dirname, 'images'), { maxAge: 0 }));
+app.use('/temple-images', express.static(path.join(__dirname, 'temple-images'), { maxAge: 0 }));
+app.use('/spiritual', express.static(path.join(__dirname, 'spiritual'), { maxAge: 0 }));
+app.use('/grand-festival-images', express.static(path.join(__dirname, 'grand-festival-images'), { maxAge: 0 }));
+app.use('/festivals', express.static(path.join(__dirname, 'grand-festival-images'), { maxAge: 0 }));
 app.get('/', (req, res) => {
+    res.set('Cache-Control', 'no-cache');
     res.sendFile(path.join(__dirname, 'index.html'));
 });
 

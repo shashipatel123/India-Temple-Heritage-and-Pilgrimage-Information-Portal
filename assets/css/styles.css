@@ -386,6 +386,7 @@ img {
 .card-img {
     height: 200px;
     overflow: hidden;
+    position: relative;
 }
 
 .card-img img {
@@ -762,11 +763,12 @@ img {
 .modal-content {
     background-color: var(--bg-main);
     max-width: 900px;
-    margin: 50px auto;
+    margin: 30px auto;
     border-radius: 20px;
     position: relative;
     padding: 0;
-    overflow: hidden;
+    overflow-y: auto;
+    max-height: 90vh;
 }
 
 .close-modal {
@@ -1033,13 +1035,17 @@ img {
     }
 
     .modal {
-        max-height: 90vh;
-        border-radius: 16px;
+        padding: 20px 10px;
     }
 
     .modal-content {
-        max-height: calc(90vh - 60px);
-        padding: 24px 16px;
+        max-height: 90vh;
+        margin: 20px auto;
+        overflow-y: auto;
+    }
+
+    .modal-header {
+        height: 250px;
     }
 
     .modal-img {
@@ -1048,6 +1054,15 @@ img {
 
     .modal-title {
         font-size: 1.4rem;
+    }
+
+    .modal-main-content {
+        padding: 24px;
+    }
+
+    .modal-side-content {
+        padding: 24px;
+        border-left: 1px solid var(--border-color);
     }
 }
 
@@ -1175,6 +1190,12 @@ img {
     .temple-card {
         padding: 12px;
         border-radius: 12px;
+        position: relative;
+    }
+
+    .card-img {
+        height: 150px;
+        position: relative;
     }
 
     .temple-card h3 {
@@ -1346,25 +1367,56 @@ img {
     }
 
     .modal {
-        max-height: 95vh;
-        max-width: 95vw;
-        border-radius: 12px;
-        margin: auto 10px;
+        display: flex;
+        align-items: flex-start;
+        justify-content: center;
+        padding: 20px 10px;
     }
 
     .modal-content {
-        max-height: calc(95vh - 50px);
-        padding: 20px 12px;
+        max-height: 90vh;
+        max-width: 100%;
+        padding: 0;
+        overflow-y: auto;
+        width: 100%;
     }
 
     .modal-header {
-        margin-bottom: 20px;
+        height: 200px;
+        position: relative;
+        padding: 30px 20px 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        color: var(--white);
+        margin-bottom: 0;
     }
 
     .modal-img {
-        max-height: 180px;
-        margin-bottom: 12px;
-        border-radius: 8px;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -1;
+    }
+
+    .modal-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-main-content {
+        padding: 24px 16px;
+        background-color: var(--bg-card);
+        border: none;
+    }
+
+    .modal-side-content {
+        padding: 24px 16px;
+        background-color: var(--bg-card);
+        border-left: none;
+        border-top: 1px solid var(--border-color);
     }
 
     .modal-title {
@@ -1400,9 +1452,13 @@ img {
     }
 
     .close-modal {
-        width: 36px;
-        height: 36px;
-        font-size: 1.4rem;
+        position: fixed;
+        right: 15px;
+        top: 15px;
+        width: 40px;
+        height: 40px;
+        font-size: 1.6rem;
+        z-index: 2001;
     }
 
     .btn-icon {

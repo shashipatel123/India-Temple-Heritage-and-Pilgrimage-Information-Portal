@@ -172,7 +172,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 { name: 'Puri (East)', deity: 'Lord Jagannath', state: 'Odisha' },
                 { name: 'Rameswaram (South)', deity: 'Lord Shiva', state: 'Tamil Nadu' }
             ],
-            image: 'Spritual/Char dham yatra.jpg',
+            image: 'spiritual/Char%20dham%20yatra.jpg',
             significance: 'Spiritual purification and coverage of all corners of the Indian subcontinent.'
         },
         'jyotirlinga': {
@@ -193,7 +193,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 { name: 'Ramanathaswamy', state: 'Tamil Nadu' },
                 { name: 'Grishneshwar', state: 'Maharashtra' }
             ],
-            image: 'Spritual/12 Jyothi lingas.jpg',
+            image: 'spiritual/12%20Jyothi%20lingas.jpg',
             significance: 'Ultimate devotion to Shiva and architectural brilliance of diverse Indian eras.'
         },
         'shaktipeeth': {
@@ -207,7 +207,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 { name: 'Amarnath Temple', state: 'Jammu & Kashmir' },
                 { name: 'Tara Tarini', state: 'Odisha' }
             ],
-            image: 'Temple images/shakthi peethas.jpg',
+            image: 'temple-images/shakthi%20peethas.jpg',
             significance: 'Representation of the divine feminine energy and protection of the universe.'
         }
     };

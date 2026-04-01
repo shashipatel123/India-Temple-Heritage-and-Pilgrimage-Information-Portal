@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India Temple Heritage & Pilgrimage Information Portal | Discover Sacred India</title>
+    <meta name="description"
+        content="Explore India's rich temple heritage. Find historical significance, rituals, festivals, pilgrimage routes, and darshan timings for sacred temples across India.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Core Styles -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body class="light-mode">
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-om"></i>
+                <span>TempleHeritage</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#discover">Discover</a></li>
+                <li><a href="#pilgrimage">Pilgrimage</a></li>
+                <li><a href="#heritage">Heritage</a></li>
+                <li><a href="#festivals">Festivals</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="btn-icon"><i class="fas fa-moon"></i></button>
+                <button class="btn btn-primary">Plan Pilgrimage</button>
+            </div>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero"
+        style="background-image: url('https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&q=80&w=1920'); background-size: cover; background-position: center;">
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title animate-up">Discover the Sacred <br><span>Heritage of India</span></h1>
+            <p class="hero-subtitle animate-up delay-1">Explore ancient wisdom, divine architecture, and spiritual
+                journeys across the subcontinent.</p>
+            <div class="search-box animate-up delay-2">
+                <div class="search-input">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search temple, city, or state...">
+                </div>
+                <div class="search-category">
+                    <select id="category-filter">
+                        <option value="all">All Categories</option>
+                        <option value="jyotirlinga">Jyotirlingas</option>
+                        <option value="shaktipeeth">Shakti Peethas</option>
+                        <option value="ancient">Ancient Heritage</option>
+                        <option value="south">South Indian</option>
+                        <option value="north">North Indian</option>
+                    </select>
+                </div>
+                <button class="btn btn-accent"
+                    onclick="document.getElementById('discover').scrollIntoView({behavior: 'smooth'})">Explore
+                    Now</button>
+            </div>
+            <div class="hero-stats animate-up delay-3">
+                <div class="stat-item">
+                    <span class="stat-number">1000+</span>
+                    <span class="stat-label">Temples Documented</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">50+</span>
+                    <span class="stat-label">States & UTs</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Pilgrim Support</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Featured Temples Section -->
+        <section id="discover" class="featured-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Enchanting Spiritual Landmarks</h2>
+                    <p class="section-subtitle">Handpicked shrines representing the pinnacle of Indian sculpture and
+                        spirituality.</p>
+                </div>
+                <div id="temple-grid" class="temple-grid">
+                    <!-- Temple Cards will be injected here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories / Spiritual Circuits -->
+        <section id="pilgrimage" class="circuits-section">
+            <div class="container">
+                <h2 class="section-title text-center">Spiritual Circuits</h2>
+                <div class="circuits-container">
+                    <div class="circuit-card" style="background-image: url('Spritual/Char dham yatra.jpg');">
+                        <div class="circuit-content">
+                            <h3>Char Dham Yatra</h3>
+                            <p>Badrinath, Dwarka, Puri, and Rameswaram.</p>
+                            <a href="#" class="btn btn-outline">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="circuit-card" style="background-image: url('Spritual/12 Jyothi lingas.jpg');">
+                        <div class="circuit-content">
+                            <h3>12 Jyotirlingas</h3>
+                            <p>The cosmic light shrines of Lord Shiva.</p>
+                            <a href="#" class="btn btn-outline">Explore Circuit</a>
+                        </div>
+                    </div>
+                    <div class="circuit-card" style="background-image: url('Temple images/shakthi peethas.jpg');">
+                        <div class="circuit-content">
+                            <h3>51 Shakti Peethas</h3>
+                            <p>Where the divine feminine resides.</p>
+                            <a href="#" class="btn btn-outline">Discover Power</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section Refinement -->
+        <section id="heritage" class="about-section">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-image animate-left">
+                        <img id="heritage-image" src="Images/Konark temple.jpg" alt="Indian Temple Architecture">
+                        <div class="image-accent"></div>
+                    </div>
+                    <div class="about-text animate-right">
+                        <h2 class="section-title">Preserving Ancient Wisdom</h2>
+                        <p>Our goal is to create a bridge between the physical and the spiritual. We provide a space for
+                            users to explore the history, mythology, and unique features of every temple across the
+                            continent.</p>
+                        <div class="feature-list">
+                            <div class="feature-item">
+                                <i class="fas fa-landmark"></i>
+                                <div>
+                                    <h4>Architectural Brilliance</h4>
+                                    <p>Detailed breakdowns of Nagara, Dravida, and Vesara styles.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-scroll"></i>
+                                <div>
+                                    <h4>Ancient Scriptures</h4>
+                                    <p>Information sourced from authentic Puranas and Agamas.</p>
+                                </div>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-map-marked-alt"></i>
+                                <div>
+                                    <h4>Location Based Services</h4>
+                                    <p>Find the nearest spiritual landmark with navigation aids.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary">Our Full Mission</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Festivals Section -->
+        <section id="festivals" class="festivals-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Grand Festivals & Events</h2>
+                    <p class="section-subtitle">Experience the vibrant traditions and spiritual fervor of India's major
+                        celebrations.</p>
+                </div>
+                <div class="festivals-grid">
+                    <div class="festival-card">
+                        <div class="fest-img">
+                            <img src="Grand festival & images/Maha shivaratri.jpg" alt="Mahashivratri">
+                        </div>
+                        <div class="fest-content">
+                            <span class="fest-date">February - March</span>
+                            <h3>Mahashivratri</h3>
+                            <p>The great night of Shiva, celebrated with overnight vigils and fasting across all
+                                Jyotirlingas.</p>
+                        </div>
+                    </div>
+                    <div class="festival-card">
+                        <div class="fest-img">
+                            <img src="Grand festival & images/Jaganath rata yatra.webp" alt="Ratha Yatra">
+                        </div>
+                        <div class="fest-content">
+                            <span class="fest-date">June - July</span>
+                            <h3>Jagannath Ratha Yatra</h3>
+                            <p>The colossal chariot festival of Puri, where Lord Jagannath visits his birthplace.</p>
+                        </div>
+                    </div>
+                    <div class="festival-card">
+                        <div class="fest-img">
+                            <img src="Grand festival & images/Deepawali.webp" alt="Deepawali">
+                        </div>
+                        <div class="fest-content">
+                            <span class="fest-date">October - November</span>
+                            <h3>Deepawali (Varanasi)</h3>
+                            <p>The festival of lights, reaching its spiritual peak with the Dev Deepawali in Varanasi.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Section -->
+        <section class="community-section">
+            <div class="container">
+                <div class="community-card">
+                    <div class="community-content">
+                        <h2>Join Our Spiritual Community</h2>
+                        <p>Stay updated with temple festivals, special darshan timings, and pilgrimage guides delivered
+                            to your inbox.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Enter your email address" required>
+                            <button type="submit" class="btn btn-accent">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="logo">
+                        <i class="fas fa-om"></i>
+                        <span>TempleHeritage</span>
+                    </div>
+                    <p>Dedicated to providing authentic and detailed information about India's spiritual landscapes for
+                        pilgrims and history lovers worldwide.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="https://www.incredibleindia.org/en/destinations/spiritual-places.html"
+                                target="_blank">Incredible India Spiritual</a></li>
+                        <li><a href="#">Temple Directory</a></li>
+                        <li><a href="#">Pilgrimage Routes</a></li>
+                        <li><a href="#">Visitor FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-envelope"></i> info@templeheritage.in</p>
+                    <p><i class="fas fa-phone"></i> +91 000 000 0000</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Varanasi, Uttar Pradesh, India</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 India Temple Heritage & Pilgrimage Portal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Temple Detail Modal -->
+    <div id="temple-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body" id="modal-details">
+                <!-- Dynamic content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
